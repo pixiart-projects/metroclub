@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="stylesheet" href="style.css" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://unpkg.com/scrollreveal"></script>
+<script src="app.js" defer></script>
+<title>Metro Club</title>
+</head>
+<body>
+<nav class="nav" aria-label="Główna nawigacja klubu">
+<a
+href="#top"
+class="logo"
+aria-label="Powrót na początek strony Metro Club"
+>
+<h1 class="logo__primary">Metro</h1>
+<h2 class="logo__secondary">club</h2>
+<div class="logo__blob" aria-hidden="true"></div>
+</a>
+<button class="nav__toggle" aria-label="Toggle menu">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<ul class="nav__list">
+<li class="nav__item"><a href="#about" class="nav__link">O nas</a></li>
+<li class="nav__item"><a href="#djs" class="nav__link">DJ-e</a></li>
+<li class="nav__item">
+<a href="#online" class="nav__link">Online Vibes</a>
+</li>
+<li class="nav__item">
+<a href="#gallery" class="nav__link">Galeria</a>
+</li>
+<li class="nav__item">
+<a href="#events" class="nav__link">Wydarzenia</a>
+</li>
+<li class="nav__item">
+<a href="#reservations" class="nav__link">Rezerwacje</a>
+</li>
+<li class="nav__item">
+<a href="#contact" class="nav__link">Kontakt</a>
+</li>
+</ul>
+</nav>
+<main class="page">
+<header class="hero">
+<video
+class="hero__video"
+src="disco.mp4"
+autoplay
+muted
+loop
+aria-hidden="true"
+></video>
+<svg class="hero__banner">
+<defs>
+<mask id="mask">
+<rect fill="white" width="120%" height="100%"></rect>
+<text
+    class="hero__banner-text hero__main-text"
+    x="50%"
+    y="15vw"
+    dominant-baseline="middle"
+    text-anchor="middle"
+>
+    METRO
+</text>
+
+<text
+    class="hero__banner-text hero__sub-text"
+    x="52%"
+    y="27vw"
+    dominant-baseline="middle"
+    text-anchor="middle"
+    transform="rotate(5,45,45)"
+>
+    Dance Club
+</text>
+</mask>
+<rect width="100%" height="100%" class="hero__mask-fill"></rect>
+</defs>
+<rect width="100%" height="100%" class="hero__mask-fill"></rect>
+</svg>
+</header>
+<section class="about section" id="about">
+    <div class="zipper-top">
+        <div class="zipper-teeth"></div>
+        <div class="zipper-slider">
+            <svg class="slider-handle" width="50" height="50" viewBox="0 0 26 26">
+                <path d="M8 16 L14 22 L14 20 L24 20 L24 12 L14 12 L14 10 Z"
+                      stroke="#00ffff" stroke-width="3" fill="none"
+                      style="filter: drop-shadow(0 0 6px #00ffff)" />
+            </svg>
+        </div>
+    </div>
+    <div class="about__content section__content">
+        <div id="default-content" class="about__content-default">
+            <h2 class="about__title section__title">Poznaj nas</h2>
+            <div class="about__text">
+                <div class="about__slogan-container">
+    <h3 class="about__slogan-text"> to Twój bilet do innej rzeczywistości...</h3>
+</div>
+                <ul class="about__manifest-list">
+                    <li>
+                        <div class="manifest__header">
+                            <span class="about__icon-wrapper">
+                                <i class="fas fa-microchip about__icon"></i>
+                            </span>
+                            <span class="manifest__heading">Wizja</span>
+                        </div>
+                        <div class="manifest__text-content">
+                            Dostarczamy niezapomniane wrażenia poza kodem codzienności.
+                        </div>
+                        <span class="manifest-label">wrażenia</span>
+                    </li>
+                    <li>
+                        <div class="manifest__header">
+                            <span class="about__icon-wrapper">
+                                <i class="fas fa-wifi about__icon"></i>
+                            </span>
+                            <span class="manifest__heading">Łączność</span>
+                        </div>
+                        <div class="manifest__text-content">
+                            Twój nexus w cyfrowym mieście.
+                        </div>
+                        <span class="manifest-label">nexus</span>
+                    </li>
+                    <li>
+                        <div class="manifest__header">
+                            <span class="about__icon-wrapper">
+                                <i class="fas fa-volume-up about__icon"></i>
+                            </span>
+                            <span class="manifest__heading">Dźwięk</span>
+                        </div>
+                        <div class="manifest__text-content">
+                            System 2000W Hi-Res. Poczuj bity w każdej komórce ciała.
+                        </div>
+                        <span class="manifest-label">dźwięk</span>
+                    </li>
+                    <li>
+                        <div class="manifest__header">
+                            <span class="about__icon-wrapper">
+                                <i class="fas fa-moon about__icon"></i>
+                            </span>
+                            <span class="manifest__heading">Klimat</span>
+                        </div>
+                        <div class="manifest__text-content">
+                            Neon Noir, dym i ciemne, futurystyczne otoczenie.
+                        </div>
+                        <span class="manifest-label">noir</span>
+                    </li>
+                    <li>
+                        <div class="manifest__header">
+                            <span class="about__icon-wrapper">
+                                <i class="fas fa-lock about__icon"></i>
+                            </span>
+                            <span class="manifest__heading">Bezpieczeństwo</span>
+                        </div>
+                        <div class="manifest__text-content">
+                            Weryfikacja i prywatność.
+                        </div>
+                        <span class="manifest-label">prywatność</span>
+                    </li>
+                    <li>
+                        <div class="manifest__header">
+                            <span class="about__icon-wrapper">
+                                <i class="fas fa-eye about__icon"></i>
+                            </span>
+                            <span class="manifest__heading">Immersja</span>
+                        </div>
+                        <div class="manifest__text-content">
+                            Sensoryczny overload. Zaprojektowane, by zhakować Twoje percepcje.
+                        </div>
+                        <span class="manifest-label">sensoryka</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div id="promo-content" class="about__promo-content">     
+<div class="bonus-heading-wrapper wrapper_bonus">
+  <span class="contact__social-icon">
+    <i class="fas fa-bell"></i>
+  </span>
+  <h2 class="about__title section__title about__title--bonus">BONUS</h2>
+  <span class="contact__social-icon">
+    <i class="fas fa-bell"></i>
+  </span>
+</div>   
+            <h3 class="about__heading ">
+                Odbierz <strong>30% RABATU</strong> na pierwszy bilet!
+            </h3>
+            <p class="about__paragraph ">
+                TWÓJ KOD:
+            </p>
+            <div class="promo-text-box">
+                <span class="promo-code-value--boxed">
+                    CYBER-GREETING-30
+                </span>
+            </div>
+            <p class="about__paragraph about__paragraph--fine-print">
+                *Hasło aktywuj przy wejściu. Oferta ograniczona czasowo.
+            </p>
+        </div>
+    </div>
+</section>
+<section class="djs section" id="djs">
+    <div class="djs__container">
+        <h2 class="djs__title section__title">Nasi Rezydenci</h2>
+        <div class="djs__grid" id="djs-grid-cards">
+            <article class="djs__card" data-dj-id="neon">
+                <img src="images/dj_neon.jpg" alt="DJ NEON - Techno, House" class="djs__photo" />
+                <div class="djs__info">
+                    <h3 class="djs__name">DJ NEON</h3>
+                    <p class="djs__genre">TECHNO / HOUSE</p>
+                    <p class="djs__desc">Twórca naszych 'Electric Dreams'...</p>
+                </div>
+            </article>
+            <article class="djs__card" data-dj-id="annad">
+                <img src="images/dj_annad.jpg" alt="Anna D. - Disco, R&B" class="djs__photo" />
+                <div class="djs__info">
+                    <h3 class="djs__name">ANNA D.</h3>
+                    <p class="djs__genre">DISCO / R&B</p>
+                    <p class="djs__desc">Królowa 'Retro Groove'...</p>
+                </div>
+            </article>
+            <article class="djs__card" data-dj-id="subzero">
+                <img src="images/dj_subzero.jpg" alt="SubZero - Hardstyle, Trap" class="djs__photo" />
+                <div class="djs__info">
+                    <h3 class="djs__name">SUBZERO</h3>
+                    <p class="djs__genre">HARDSTYLE / TRAP</p>
+                    <p class="djs__desc">Gdy atmosfera sięga zenitu...</p>
+                </div>
+            </article>
+        </div>
+        <div id="djs-extended-view" class="djs__extended-view hidden" aria-live="polite">
+            <button id="close-dj-view" class="djs__close-btn btn-neon">X</button>
+            <div class="djs__main-content">
+                <div class="djs__photo-display">
+                    <img id="extended-dj-photo" src="" alt="Zdjęcie wybranego DJ-a" />
+                </div>
+                <div class="djs__details-panel">
+                    <h3 id="extended-dj-name" class="djs__extended-heading"></h3>
+                    <p id="extended-dj-genre" class="djs__extended-genre"></p>
+                    <p id="extended-dj-bio" class="djs__extended-bio"></p>
+                    
+                    <div class="djs__thumbnail-strip"></div> 
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+<div class="cta-outline">
+<section class="cta section" id="online">
+    <div class="cta__content section__content">
+        <h2 class="cta__title section__title">Online Vibes</h2>
+        <div class="cta__text">
+            <h3 class="cta__heading">Poczuj online Wibracje Nocy! <span class="arrow">→</span></h3>
+            <p class="cta__paragraph">
+                Kliknij i zanurz się w świat Metro Club...
+            </p>
+        </div>    
+        <div class="btn">
+            <button class="btn__element" type="button" id="toggleAudioButton">
+                START PLAY
+            </button>
+        </div>
+        <div
+            id="dj-visualizer"
+            class="visualizer hidden"
+            role="region"
+            aria-label="Wizualizator Muzyki Online"
+        >
+            <canvas id="audioCanvas" width="800" height="200"></canvas>
+            <div class="dj-info" aria-live="polite">
+                <p>Gra DJ: <span id="current-dj">DJ NEON</span></p>
+            </div>
+            <audio id="onlineAudio" crossorigin="anonymous"></audio>
+            <button id="closeVisualizer" class="btn-neon">Zamknij</button>
+        </div>
+    </div> 
+</section>
+</div>
+<section class="gallery section" id="gallery">
+<h2 class="gallery__title section__title">Galeria</h2>
+<div class="gallery__container">
+<div class="gallery__main">
+<img
+id="gallery__main-image"
+src="images/gallery_3_vip.jpg"
+alt="Główny widok klubu, strefa VIP"
+class="gallery__image"
+/>
+</div>
+<div class="gallery__thumbnails">
+<img
+src="images/gallery_1_stage.jpg"
+data-full-src="images/gallery_1_stage.jpg"
+alt="Miniatura: Scena klubu i parkiet"
+class="gallery__thumb"
+/>
+<img
+src="images/gallery_2_bar.jpg"
+data-full-src="images/gallery_2_bar.jpg"
+alt="Miniatura: Bar z neonowym podświetleniem"
+class="gallery__thumb"
+/>
+<img
+src="images/gallery_3_vip.jpg"
+data-full-src="images/gallery_3_vip.jpg"
+alt="Miniatura: Strefa VIP ze stolikami"
+class="gallery__thumb active"
+/>
+<img
+src="images/gallery_4_crowd.jpg"
+data-full-src="images/gallery_4_crowd.jpg"
+alt="Miniatura: Tłum bawiących się ludzi"
+class="gallery__thumb"
+/>
+<img
+src="images/gallery_5_dancers.jpg"
+data-full-src="images/gallery_5_dancers.jpg"
+alt="Miniatura: Tancerze i efekty świetlne"
+class="gallery__thumb"
+/>
+<img
+src="images/gallery_6_cocktail.jpg"
+data-full-src="images/gallery_6_cocktail.jpg"
+alt="Miniatura: Egzotyczny koktajl na barze"
+class="gallery__thumb"
+/>
+</div>
+</div>
+</section>
+<section class="events section" id="events">
+<h2 class="events__title section__title">Wydarzenia</h2>
+<div class="events__list">
+<article class="events__item">
+<div class="events__card-inner">
+<div class="events__front">
+<h3 class="events__heading">Sobota: 'Electric Dreams'</h3>
+<p class="events__paragraph">
+Noc pełna energetycznego house i techno. Poczuj wibracje przyszłości.
+</p>
+<span class="click-hint">Kliknij po szczegóły ↻</span>
+</div>
+<div class="events__back">
+<h3 class="events__heading">Szczegóły</h3>
+<ul class="events__details-list">
+<li>🕒 Start: 22:00</li>
+<li>🎫 Wstęp: 30 PLN</li>
+<li>🎧 Line-up: DJ Neon, Cyber Vixen</li>
+</ul>
+<button class="btn-neon btn-small">KUP BILET</button>
+</div>
+</div>
+</article>
+<article class="events__item">
+<div class="events__card-inner">
+<div class="events__front">
+<h3 class="events__heading">Piątek: 'Retro Groove'</h3>
+<p class="events__paragraph">Powrót do lat 80. Synthwave, neony i nostalgia w najlepszym wydaniu.</p>
+<span class="click-hint">Kliknij po szczegóły ↻</span>
+</div>
+<div class="events__back">
+<h3 class="events__heading">Szczegóły</h3>
+<ul class="events__details-list">
+<li>🕒 Start: 21:00</li>
+<li>🎫 Wstęp: 20 PLN (Free do 23:00)</li>
+<li>🎧 Line-up: Anna D.</li>
+</ul>
+<button class="btn-neon btn-small">KUP BILET</button>
+</div>
+</div>
+</article>
+<article class="events__item">
+<div class="events__card-inner">
+<div class="events__front">
+<h3 class="events__heading">Środa: 'Open Mic Night'</h3>
+<p class="events__paragraph">Odkryj lokalne talenty lub pokaż co potrafisz na scenie.</p>
+<span class="click-hint">Kliknij po szczegóły ↻</span>
+</div>
+<div class="events__back">
+<h3 class="events__heading">Szczegóły</h3>
+<ul class="events__details-list">
+<li>🕒 Start: 20:00</li>
+<li>🎫 Wstęp: FREE</li>
+<li>🎤 Zapisy: Przy barze</li>
+</ul>
+<button class="btn-neon btn-small">ZAPISZ SIĘ</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<section class="reservations section" id="reservations">
+<h2 class="reservations__title section__title ">Rezerwacje</h2>
+<div class="reservations__details section__content">
+<h3 class="reservations__heading">
+Zarezerwuj stół VIP i ciesz się wyjątkowym komfortem.
+</h3>
+<p class="reservations__paragraph">
+Gwarantujemy prywatną przestrzeń, szybszą obsługę...
+</p>
+<div class="reservations__contact">
+<p>📞 +48 123 456 789</p>
+<p>📧 rezerwacje@metroclub.pl</p>
+</div>
+</div>
+<button id="reserve-btn" class="reserve-btn btn-neon">
+Zarezerwuj teraz
+</button>
+<form id="reservation-form" class="reservation-form hidden">
+<h3>Formularz Rezerwacji Stolika VIP</h3>
+<div class="form-group">
+<label for="name">Imię i Nazwisko:</label>
+<input type="text" id="name" name="name" required />
+</div>
+<div class="form-group">
+<label for="date">Data (Piątek/Sobota):</label>
+<input type="date" id="date" name="date" required />
+</div>
+<div class="form-group">
+<label for="guests">Liczba osób:</label>
+<input
+type="number"
+id="guests"
+name="guests"
+min="2"
+max="15"
+required
+/>
+</div>
+<div class="form-group">
+<label for="phone">Numer telefonu:</label>
+<input type="tel" id="phone" name="phone" />
+</div>
+<button type="submit" class="submit-btn">Wyślij Rezerwację</button>
+<button type="button" id="cancel-reserve-btn" class="cancel-btn">
+Anuluj
+</button>
+</form>
+</section>
+<section class="contact section" id="contact">
+<h2 class="contact__title section__title ">Kontakt</h2>
+<div class="contact__bg-text">METRO</div>
+<p class="contact__address">Ul. Klubowa 10, 00-001 Warszawa</p>
+<div class="contact__glass-card">
+<p class="contact__hours">Piątek-Sobota <br/>21:00 - 5:00</p>
+</div>
+<p class="contact__transport">Dojazd: <span>Tramwaj 7/15, <br/>przystanek 'Centrum Nocy'</span></p>
+<div class="contact__social-icons-wrapper">
+<a href="#" class="contact__social-icon"><i class="fab fa-facebook-f"></i></a>
+<a href="#" class="contact__social-icon"><i class="fab fa-tiktok"></i></a>
+<a href="#" class="contact__social-icon"><i class="fab fa-x-twitter"></i></a>
+</div>
+</section>
+</main>
+<footer class="footer">
+        <p>&copy; 2025 Twój Klub/Projekt. Wszelkie prawa zastrzeżone.</p>
+<div class="author-info">
+    <a
+        href="mailto:info@pixiart.pl?subject=Wiadomość ze strony Pixiart"
+        class="author-link-tile" 
+    >
+        <p>info@pixiart.pl</p>
+    </a>
+    <a href="https://pixiart.pl" target="_blank" class="author-link-tile">
+        <p>pixiart.pl</p>
+    </a>
+</div>
+    </footer>
+</body>
+</html>
