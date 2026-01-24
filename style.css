@@ -35,13 +35,13 @@ width: 12px;
 }
 ::-webkit-scrollbar-track {
 border-radius: 6px;
-background-color: #24284b; /* ciemny, matowy szary */
+background-color: #24284b;
 border: 2px solid #1f1f31;
 }
 ::-webkit-scrollbar-thumb {
 border-radius: 6px;
-background-color: #b8b8bb; /* średni szary, matowy */
-border: 2px solid #33333d; /* tworzy efekt „plastikowego wcięcia” */
+background-color: #b8b8bb; 
+border: 2px solid #33333d;
 }
 
 .hero__video {
