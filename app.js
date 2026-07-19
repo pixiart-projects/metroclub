@@ -407,7 +407,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const slider = document.querySelector('.zipper-slider');
     const aboutSection = document.getElementById('about');
 
-    const CZAS_PRZYTRZYMANIA = 500;
+    const CZAS_PRZYTRZYMANIA = 100;
     const MOVE_THRESHOLD = 5;
 
     let pressTimer;

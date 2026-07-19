@@ -1,11 +1,4 @@
-
-@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Comforter+Brush&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Dela+Gothic+One&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Blinker:wght@400;700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Blinker:wght@400;700&family=Comforter+Brush&family=Dela+Gothic+One&family=Raleway:wght@900&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Blinker:wght@400;700&family=Comforter+Brush&family=Dela+Gothic+One&family=IBM+Plex+Mono:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Blinker:wght@400;700&family=Comforter+Brush&family=Dela+Gothic+One&family=IBM+Plex+Mono:wght@700&family=Raleway:wght@900&display=swap');
 
 :root {
 --color-primary-dark: #02011b;
@@ -22,6 +15,9 @@ margin: 0;
 padding: 0;
 box-sizing: border-box;
 scroll-behavior: smooth;
+}
+html {
+overflow-x: hidden;
 }
 body {
 background: #bb00ff;
@@ -82,6 +78,17 @@ fill: var(--color-primary-dark);
 fill: #000;
 }
 }
+.hero__banner-text {
+    font-family: 'Arial Black', sans-serif; 
+    font-weight: 900;
+}
+.hero__main-text {
+    font-size: 19vw; 
+}
+.hero__sub-text {
+    font-size: 14vw;
+}
+
 .logo {
     flex: 0 0 auto;
     width: max-content;
@@ -105,10 +112,9 @@ var(--color-neon-pink) 65%,
 rgba(255, 0, 255, 0) 100%
 );
 background-size: 300% 100%;
-animation: energyFlowVibrant 1.5s linear infinite;
+animation: neonShift 3s ease infinite;
 position: relative;
 overflow: hidden;
-animation: neonShift 3s ease infinite;
 box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5),
 inset 0 2px 4px rgba(255, 255, 255, 0.08);
 }
@@ -139,14 +145,6 @@ rgba(255, 255, 255, 0) 100%
 transform: rotate(25deg);
 animation: shine 2.5s infinite;
 }
-@keyframes shine {
-0% {
-transform: translateX(-100%) rotate(25deg);
-}
-100% {
-transform: translateX(100%) rotate(25deg);
-}
-}
 .logo:hover {
 transform: translateX(3px);
 }
@@ -159,7 +157,7 @@ text-shadow: 0 0 6px rgba(0, 255, 255, 0.6), 0 0 12px rgba(255, 0, 255, 0.5),
 }
 .logo__secondary {
 font-size: 1rem;
-font-family: var(--font-content); /* Blinker */
+font-family: var(--font-content);
 font-weight: 400;
 margin: 0;
 text-shadow: 0 0 3px rgba(0, 255, 255, 0.3), 0 0 6px rgba(255, 0, 255, 0.3);
@@ -261,24 +259,6 @@ text-shadow: 0 0 3px rgba(0, 255, 255, 0.3), 0 0 6px rgba(255, 0, 255, 0.3);
         background-position: 0% 50%;
     }
 }
-.nav__toggle {
-    display: none; 
-    flex-direction: column;
-    justify-content: space-around;
-    width: 30px;
-    height: 25px;
-    background: transparent;
-    border: none;
-    cursor: pointer;
-    z-index: 1100;
-}
-.nav__toggle span {
-    width: 100%;
-    height: 3px;
-    background-color: var(--color-neon-cyan);
-    border-radius: 2px;
-    transition: all 0.3s ease;
-}
 .section {
 width: 100vw;
 padding: 10vw 0;
@@ -359,7 +339,7 @@ clip-path: polygon(0 0, 100% 5.41vw, 100% 100%, 0 calc(100% - 5.41vw));
 }
 .about__content {
 position: relative; 
-z-index: 3;
+z-index: 1;
 max-width: 1200px;
 margin: 0 auto;
 padding: 5vw 5%; 
@@ -863,7 +843,7 @@ margin-top: -10px;
 display: flex;
 justify-content: center;
 align-items: center;
-cursor: pointer;
+cursor: grab;
 background: rgba(255, 255, 255, 0.1);
 backdrop-filter: blur(4px);
 border-radius: 8px;
@@ -872,10 +852,25 @@ border-bottom: 3px solid rgba(255, 255, 255, 0.3);
 border-right: 1px solid rgba(255, 255, 255, 0.2);
 box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5), inset 0 2px 4px rgba(255, 255, 255, 0.15);
 transition: all .3s ease, left 0.5s ease;
+animation: sliderHint 1.8s ease-in-out infinite;
+}
+.zipper-slider:active {
+cursor: grabbing;
+}
+@keyframes sliderHint {
+0%, 100% { 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5), inset 0 2px 4px rgba(255,255,255,0.15);
+    transform: translateX(0);
+}
+50% { 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5), 0 0 5px 3px var(--color-neon-cyan), 0 0 30px rgba(20,255,233,0.9), inset 0 2px 4px rgba(255,255,255,0.15);
+    transform: translateX(-8px);
+}
 }
 .about.zipper-open .zipper-slider {
 left: 6%;
 transform: none;
+animation: none;
 }
 .zipper-slider:hover {
 border-bottom: 3px solid rgba(255, 255, 255, 0.7);
@@ -1018,7 +1013,6 @@ box-shadow: 0 2px 4px rgba(0, 0, 0, 0.5),
 inset 0 2px 4px rgba(255, 255, 255, 0.08);
 }
 .djs__container {
-
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -1123,51 +1117,6 @@ letter-spacing: 1px;
     flex-direction: column;
     align-items: center;
     position: relative;
-    background-color: #1a0847;
-    border-radius: 15px;
-    padding: 30px;
-    box-shadow: 0 0 30px rgba(20, 255, 233, 0.5);
-    animation: fadeIn 0.5s ease-out;
-    margin: 0 auto; 
-}
-
-.about__content {
-    position: relative; 
-    z-index: 1; 
-}
-.hero__banner-text {
-    font-family: 'Arial Black', sans-serif; 
-    font-weight: 900;
-}
-
-.hero__main-text {
-    font-size: 19vw; 
-}
-
-.hero__sub-text {
-    font-size: 14vw;
-}
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-        transform: translateY(20px);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-}
-.djs__grid.hidden,
-.hidden {
-    display: none !important;
-}
-.djs__extended-view {
-    width: 90%;
-    max-width: 1100px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    position: relative; 
     background-color: rgb(17,17,17,0.5);
     border-radius: 15px;
     padding: 30px;
@@ -1354,22 +1303,6 @@ font-family: var(--font-header);
 text-align: center;
 transition: all 0.1s ease-in-out;
 } 
-@keyframes energyFlow {
-0% {
-background-position: -150% 0;
-}
-100% {
-background-position: 150% 0;
-}
-}
-@keyframes energyFlowVibrant {
-0% {
-background-position: -150% 0;
-}
-100% {
-background-position: 150% 0;
-}
-}
 .btn::before {
 content: '';
 position: absolute;
@@ -1385,14 +1318,6 @@ rgba(255, 255, 255, 0) 100%
 );
 transform: rotate(45deg);
 animation: shine 2.5s infinite;
-}
-@keyframes shine {
-0% {
-transform: translateX(-100%) rotate(65deg);
-}
-100% {
-transform: translateX(100%) rotate(65deg);
-}
 }
 .btn:hover {
 background: linear-gradient(
@@ -1771,9 +1696,6 @@ width: 100%;
 height: 200px;
 display: block;
 }
-.hidden {
-display: none !important;
-}
 .reservation-form:not(.hidden) {
 display: block;
 }
@@ -1995,32 +1917,6 @@ background-color: rgba(11, 11, 43, 0.1);
 color: var(--color-neon-yellow);
 text-shadow: 0 0 15px var(--color-neon-yellow);
 }
-@keyframes energyFlow {
-0% {
-background-position: -150% 0;
-}
-100% {
-background-position: 150% 0;
-}
-}
-
-@keyframes energyFlowVibrant {
-0% {
-background-position: -150% 0;
-}
-100% {
-background-position: 150% 0;
-}
-}
-
-@keyframes shine {
-0% {
-transform: translateX(-100%) rotate(65deg);
-}
-100% {
-transform: translateX(100%) rotate(65deg);
-}
-}
 .footer {
 width: 100%;
 padding: 20px 0;
@@ -2234,7 +2130,7 @@ transform: rotate(-45deg) translate(5px, -5px);
         opacity 0.25s ease;
   }
   .nav__list.active {
-      transform: translateY(0);   /* ⬇️ zjeżdża w dół */
+      transform: translateY(0);
       opacity: 1;
       pointer-events: auto;
   }
@@ -2442,3 +2338,78 @@ transform: rotate(-45deg) translate(5px, -5px);
 @media (max-width: 780px)  { .about { margin-top: 60vw; } }
 @media (max-width: 460px)  { .about { margin-top: 70vw; } }
 
+/* =========================================================
+   POPRAWKI MOBILNE — dopisane
+   1) Suwak zamka za wysoko / "zjadane" białe zęby zamka
+   2) Za duży pusty odstęp nad sekcją "Nasi Rezydenci"
+   ========================================================= */
+@media (max-width: 700px) {
+    /* 1) Zamek: schodzi niżej, żeby nie wpadał w obcięty
+          przez clip-path róg sekcji .about, a treść pod nim
+          dostaje osobny, stały odstęp, żeby zamek jej nie zasłaniał */
+    .zipper-top {
+        top: 28px;
+    }
+    .zipper-slider {
+        top: 18px;
+    }
+    .about {
+        clip-path: polygon(0 0, 100% 3vw, 100% 100%, 0 calc(100% - 3vw));
+        padding-top: 130px; /* stały, przewidywalny odstęp zamiast 10vh */
+    }
+    .about__content {
+        padding-top: 10px;
+    }
+    .zipper-top .zipper-teeth::before,
+    .zipper-top .zipper-teeth::after {
+        background: #fff;
+        box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.2),
+            0 0 8px rgba(255, 255, 255, 0.6);
+    }
+
+    /* 2) Mniej pustej przestrzeni nad "Nasi Rezydenci" */
+    .about {
+        margin-bottom: 3vw;
+    }
+    .djs {
+        padding-top: 2vw;
+    }
+    .djs__container {
+        padding: 30px 0;
+    }
+
+    /* 3) Drobny tekst "*Hasło aktywuj przy wejściu..." — miał
+          font-size: 1vw !important, więc na mobile był mikroskopijny */
+    .about__paragraph--fine-print {
+        font-size: 13px !important;
+        line-height: 1.5;
+    }
+
+    /* 4) Sztywne szerokości w px szersze niż wąski ekran —
+          to one powodowały "jeżdżenie" sekcji na boki */
+    .manifest__text-content {
+        width: 100%;
+        max-width: 270px;
+    }
+    .promo-text-box {
+        width: 90%;
+        max-width: 300px;
+    }
+    .djs__card {
+        width: 90%;
+        max-width: 300px;
+        margin: 20px auto;
+    }
+    .events__item {
+        min-width: 0;
+        width: 90%;
+        max-width: 340px;
+    }
+    .djs__photo-display {
+        max-width: 100%;
+    }
+    img, video {
+        max-width: 100%;
+        height: auto;
+    }
+}
