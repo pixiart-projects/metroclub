@@ -1144,11 +1144,13 @@ letter-spacing: 1px;
     padding-top: 20px; 
 }
 .djs__photo-display {
-    flex: 1 1 350px;
-    max-width: 450px;
-    height: 100%; 
+    flex: 0 1 280px;
+    max-width: 280px;
+    max-height: 280px;
+    align-self: center;
+    aspect-ratio: 1 / 1;
     overflow: hidden;
-    border-radius: 10px;
+    border-radius: 15px;
     box-shadow: 0 0 15px var(--color-neon-pink);
     display: flex;
 }
@@ -1191,6 +1193,12 @@ letter-spacing: 1px;
 .djs__extended-bio strong {
     color: var(--color-neon-pink); 
     font-weight: bold;
+}
+.djs__music-btn {
+    align-self: flex-start;
+    margin-top: 10px;
+    margin-bottom: 25px;
+    font-size: 1rem;
 }
 .djs__close-btn {
     position: absolute !important;

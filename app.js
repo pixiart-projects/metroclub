@@ -36,6 +36,46 @@ const mainName = document.getElementById('extended-dj-name');
 const mainGenre = document.getElementById('extended-dj-genre');
 const mainBio = document.getElementById('extended-dj-bio');
 const thumbnailStrip = document.querySelector('.djs__thumbnail-strip');
+const detailsPanel = document.querySelector('.djs__details-panel');
+
+let musicBtn = null;
+
+function setupMusicButton() {
+    if (musicBtn) return;
+
+    musicBtn = document.createElement('button');
+    musicBtn.className = 'btn-neon djs__music-btn';
+    musicBtn.innerHTML = '▶ Posłuchaj setu';
+
+    // Wstawiamy przycisk zaraz po opisie (bio), przed paskiem miniaturek
+    detailsPanel.insertBefore(musicBtn, thumbnailStrip);
+}
+
+function playDjMusic(djId) {
+    const djInfo = djData.find((d) => d.id === djId);
+    if (!djInfo) return;
+
+    const config = djs.find((d) => d.name === djInfo.name);
+    if (!config) return;
+
+    currentDJName = config.name;
+    heading.innerHTML = 'Odsłuchaj innych <span class="arrow">➜</span>';
+    onlineBtn.textContent = 'NEXT TRACK';
+
+    djNameSpan.textContent = config.name;
+    audio.src = config.src;
+    audio.currentTime = 0;
+    audio.play();
+
+    visualizerDiv.classList.remove('hidden');
+    visualizerDiv.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    isPlaying = true;
+
+    // Ustawiamy index tak, żeby "NEXT TRACK" w sekcji online kontynuował od kolejnego DJ-a
+    currentDJIndex = (djs.findIndex((d) => d.name === config.name) + 1) % djs.length;
+
+    startVisualizer(config);
+}
 
 function updateExtendedView(dj) {
     mainPhoto.src = dj.photo;
@@ -50,6 +90,9 @@ function updateExtendedView(dj) {
             thumb.classList.add('active');
         }
     });
+
+    setupMusicButton();
+    musicBtn.onclick = () => playDjMusic(dj.id);
 }
 
 function setupExtendedView() {
