@@ -156,26 +156,28 @@ thumbs.forEach((thumb) => {
     });
 });
 
-ScrollReveal().reveal('.section__title', {
-    delay: 200,
-    duration: 1000,
-    distance: '50px',
-    origin: 'bottom',
-    easing: 'ease-in-out',
-    reset: false,
-});
-
-ScrollReveal().reveal(
-    '.about__content, .djs__grid, .cta__content, .events__list, .reservations__details, .gallery__container, .contact__details',
-    {
-        delay: 300,
-        duration: 1200,
+if (typeof ScrollReveal !== 'undefined') {
+    ScrollReveal().reveal('.section__title', {
+        delay: 200,
+        duration: 1000,
         distance: '50px',
         origin: 'bottom',
         easing: 'ease-in-out',
         reset: false,
-    }
-);
+    });
+
+    ScrollReveal().reveal(
+        '.about__content, .djs__grid, .cta__content, .events__list, .reservations__details, .gallery__container, .contact__details',
+        {
+            delay: 300,
+            duration: 1200,
+            distance: '50px',
+            origin: 'bottom',
+            easing: 'ease-in-out',
+            reset: false,
+        }
+    );
+}
 
 const onlineBtn = document.querySelector('#online .btn__element');
 const visualizerDiv = document.getElementById('dj-visualizer');
